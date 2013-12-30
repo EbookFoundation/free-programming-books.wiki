@@ -10,3 +10,5 @@ Thanks for making an effort to make this Repo a better one!
 
 It feels right when you contribute to such a project.
 Just make it happen.
+
+And also if you aren't familiar with git, [Learn it](http://try.github.io/)!
