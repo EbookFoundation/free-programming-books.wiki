@@ -33,7 +33,7 @@ So let's assume, I had done a clone of vhf/free-programming-books a couple weeks
 
 `git checkout master` (make sure you are on master branch)
 
-`git pull vhf master` (pull changes from vhf and merge them to ours)
+`git pull vhf master` (pull changes from vhf and merge them to your local repo)
 
 `git push origin master` (push our now updated local repo to your github fork so that it is updated as well
 
