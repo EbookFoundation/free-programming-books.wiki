@@ -1,1 +1,0 @@
-[CLICK HERE](https://github.com/vhf/free-programming-books/blob/master/CONTRIBUTING.md#formatting)
