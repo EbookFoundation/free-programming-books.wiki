@@ -1,5 +1,7 @@
 Hi there...
 
+[README.1ST](https://github.com/vhf/free-programming-books/blob/master/CONTRIBUTING.md)
+
 Thanks for making an effort to make this Repo a better one!
 
 **First make sure that the link doesn't exist in repository.** Then:
