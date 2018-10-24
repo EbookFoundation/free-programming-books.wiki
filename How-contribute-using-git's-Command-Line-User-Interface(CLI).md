@@ -174,7 +174,7 @@ now we have in our local repository other than remote origin(Forked repo) also r
 
 > upstream	git@github.com:EbookFoundation/free-programming-books.git (push)
 
-the same info is available also with 
+The same info is available also without the -v (verbose) flag 
 
 
 > harrykar@harrysas:~/git_repos/free-programming-books$ **git remote**
@@ -187,7 +187,7 @@ the same info is available also with
 The following command connect with our remote origin and shows us some info about origin(forked repo).
 
 
-> harrykar@harrysas:~/git_repos/free-programming-books$ **git remote show origin **
+> harrykar@harrysas:~/git_repos/free-programming-books$ **git remote show origin**
 
 > * remote origin
 
