@@ -12,8 +12,10 @@ For all other users git is available on all major platforms. Consult the officia
 
 ## Configuration
 Git comes with a long list of configuration options covering everything from your name to your favorite editor and merge tool. You can set options with 
+
 1. the git config command, or 
 1. by manually editing a file called _.gitconfig_ in your [home directory](https://en.wikipedia.org/wiki/Home_directory).
+
 Some of the most common options are presented below.
 
 ### User Info
@@ -45,7 +47,8 @@ If you’re coming from an [SVN](https://en.wikipedia.org/wiki/Apache_Subversion
 >     git config --global alias.co checkout
 >     git config --global alias.br branch
 
-[Here](https://gist.github.com/mwhite/6887990) you can find some more useful aliases
+[Here](https://gist.github.com/mwhite/6887990) you can find some more useful aliases.
+
 Learn more by running the _git help config_ in your git [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) prompt.
 
 ### Initializing Repositories
@@ -58,7 +61,7 @@ in case we were out of the project directory the argument of _git init_ command 
 
 # Tutorial
 
-Here are two main [collaborative development models](https://help.github.com/articles/about-collaborative-development-models/) we're using the more general _fork and pull_ collaboration model adopted from the majority of the Open Source projects
+Here are two main [collaborative development models](https://help.github.com/articles/about-collaborative-development-models/) we're using the more general _fork and pull_ collaboration model adopted from the majority of the [Open Source](https://en.wikipedia.org/wiki/Open-source_model) projects
 
 ## Getting Started
 
@@ -106,15 +109,15 @@ As result GitHub's system has forked(copied an exact copy -at the fork time-) fr
 You can use either [https](https://en.wikipedia.org/wiki/HTTPS) or [ssh](https://en.wikipedia.org/wiki/Secure_Shell) protocols 
 
 Go where you want to place your local copy and issue:
-> git clone https://github.com/EbookFoundation/free-programming-books.git 
+>** git clone https://github.com/EbookFoundation/free-programming-books.git **
 
 or trough ssh
 
-> git clone git@github.com:EbookFoundation/free-programming-books.git
+>** git clone git@github.com:EbookFoundation/free-programming-books.git**
 
 That command create a clone(exact copy) of our forked copy of free-programming-books repository on our local disk mean transfer from our GitHub account the needed files create a new directory named free-programming-books in the place we choose and put the downloaded files into that directory. Also add in there a .git (hidden -because of dot-) directory that represent the very real git's repository of free-programming-books. The output of that command is:
 
-> harrykar@harrysas:~/Desktop/test$ git clone git@github.com:EbookFoundation/free-programming-books.git
+> harrykar@harrysas:~/Desktop/test$ **git clone git@github.com:EbookFoundation/free-programming-books.git**
 
 > Initialized empty Git repository in /home/harrykar/Desktop/test/free-programming-books/.git/
 
@@ -140,7 +143,8 @@ So far we've three repositories
 1. Forked public repository belongs to one of us;  now on we call it also _remote origin_
 1. Local private repository belongs to one of us 
  
-The Central public repository is continuously updated from it's integrators(people with special rights who's sole work is to investigate and finally integrate into the (Central) repository our(we're Contributors) proposals on open books). After we forked the central repository one second later probably our forked repository is out of date because of one or more changes(made from integrators) in the Central repository. 
+The Central public repository is continuously updated from it's _Integrators_(people with special rights who's sole work is to investigate and finally integrate into the (Central) repository our(we're _Contributors_) proposals on open books). After we forked the central repository one second later probably our forked repository is out of date because of one or more changes(made from integrators) in the Central repository. 
+
 Before we send our proposal on open books to the free-programming-books Central repository we've to be updated with the latest Central's repository status. In other words we must fetch the changes made meanwhile in the Central repository just in case someone else likely has already sent the very same proposal as us themselves 
 
 How can we synchronize our outdated forked repository with the Central repository? We can do it trough our local repository. Let's see how:
