@@ -376,7 +376,7 @@ After that operation the two repos are synchronized. Make sure you're in master 
 
 > harrykar@harrysas:~/Desktop/test/free-programming-books$ **git status **
 
-> # On branch master
+> '#' On branch master
 
 > nothing to commit (working directory clean)
 
