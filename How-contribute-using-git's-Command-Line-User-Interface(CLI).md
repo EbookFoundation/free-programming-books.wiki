@@ -396,7 +396,7 @@ Notice here one can use _merge_ or _rebase_ command. I use rebase that time beca
 > Auto-merging free-programming-books.md
 
 
-Now miss only one final step and we're done the updating circle is closed: update our forked remote origin repository(that reside into our GitHub account as we know) from our (just updated) local repo
+Now miss only one final step and we're done mean the updating circle is closed: update our forked remote origin repository(that reside into our GitHub account as we know) from our (just updated) local repo
 
 
 > $ **git push -f origin master**
@@ -419,3 +419,4 @@ Now miss only one final step and we're done the updating circle is closed: updat
 >     46876e2...6807a45 master -> master (forced update)
 
 
+(to be continued...)
