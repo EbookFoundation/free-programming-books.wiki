@@ -11,7 +11,9 @@ If you're a *nix user probably git is installed per default in your system if no
 For all other users git is available on all major platforms. Consult the official [Git Web](https://desktop.github.com/) site go to Downloads section and choose the package to download in function of your platform
 
 ## Configuration
-Git comes with a long list of configuration options covering everything from your name to your favorite editor and merge tool. You can set options with the git config command, or by manually editing a file called _.gitconfig_ in your home directory.
+Git comes with a long list of configuration options covering everything from your name to your favorite editor and merge tool. You can set options with 
+1. the git config command, or 
+1. by manually editing a file called _.gitconfig_ in your [home directory](https://en.wikipedia.org/wiki/Home_directory).
 Some of the most common options are presented below.
 
 ### User Info
