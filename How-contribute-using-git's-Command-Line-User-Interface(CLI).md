@@ -1,6 +1,6 @@
 Github provides [github desktop app](https://desktop.github.com/) a GUI actually only for Windows and MacOS users but what about [*nix like](https://en.wikipedia.org/wiki/*nix) Os's(e.g. Linux) users? 
 That page include 
-* A guide for those users who can  (or want) use git only from [console(shell)](https://en.wikipedia.org/wiki/Shell_%28computing%29). After all git was born(and effectively is) as a Command Line Application and medium-experienced users take exploit all git's  powerful features  trough a console
+* A guide for those users who can  (or want) use git only from [console(shell)](https://en.wikipedia.org/wiki/Shell_%28computing%29). After all git was born(and effectively is) as a Command Line Application and medium-experienced users can exploit all git's  powerful features  trough a console
 * A tutorial on how to use git to collaborate your Open/free resources with us in free-programming-books
   
 
