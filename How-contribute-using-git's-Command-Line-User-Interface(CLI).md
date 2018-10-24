@@ -160,7 +160,7 @@ Immediately after we did _git clone_ on our forked repository we have in our loc
 Our aim now is to make a direct connection trough our local repository and our Central(Source) repository(remote upstream) in order to update our local repository to the latest status(changes) of our Central repository and after that update our forked repository(remote origin) with the contents of the (updated to the latest changes) local repository.
 
 To do all that we first have to add to our local repository the reference to our Central(Source) repository(remote upstream):
-> harrykar@harrysas:~/git_repos/free-programming-books$ **git remote add upstream **git@github.com:EbookFoundation/free-programming-books.git
+> harrykar@harrysas:~/git_repos/free-programming-books$ **git remote add upstream** git@github.com:EbookFoundation/free-programming-books.git
 
 now we have in our local repository other than remote origin(Forked repo) also remote upstream(Central repo)
 
