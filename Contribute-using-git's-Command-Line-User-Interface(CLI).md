@@ -70,6 +70,7 @@ Here are two main [collaborative development models](https://help.github.com/art
 1. create a free GitHub account 
 1. Fork the free-programming-books's central public repository
 1. Clone the forked public repository
+1. Do our first change in our local repository 
 1. Synchronize the forked repository with a changed central repository
  
 
@@ -141,6 +142,37 @@ That command create a clone(exact copy) of our forked copy of free-programming-b
 > Receiving objects: 100% (13016/13016), 4.35 MiB | 97 KiB/s, done.
 
 > Resolving deltas: 100% (7949/7949), done.
+
+
+
+## Do our very first contribution
+
+**Objective:** Assume we have to contribute on English language books. Although the contribution is at an International level there are multilingual contributors but the procedure to follow is the same for all us. What change is the file on which we have to operate.
+  
+Before go further read the [contributing page](https://github.com/EbookFoundation/free-programming-books/blob/master/CONTRIBUTING.md) about the rules to observe. 
+
+First thing first we have 
+Go to your cloned repository that's a directory(folder) named _free-programming-books_ (created by _git clone_ as we saw earlier). Open your shell and issue 
+
+> harrykar@harrysas:~/git_repos/free-programming-books$ **git status** 
+
+> # On branch master
+
+Git say we're on master branch the first thing we've to do is to create a new branch(let's call it harrykar) and move there 
+
+> harrykar@harrysas:~/git_repos/free-programming-books$ **git checkout -b harrykar** 
+
+> # On branch harrykar
+
+Ok now you can open the free-programming-books.md text file in your text editor. That file has a particular syntax and rules(nothing complex) you have to observe. One of the rules state the list of books may stay in alphabetical order(because so it's easier to find a book). 
+
+> the general form of a book is [Book's Title](link) - Author
+
+Let's say 
+
+> It's a good practice the first times to take confidence contribute not more than one book 
+
+For our example 
 
 
 ## Update our forked repository with a changed central repository
