@@ -4,7 +4,7 @@ Let's say you did a PR to add a single book in a single commit, but due to forma
 
 Here's the simplest way to do it:
 
-If you want to write the new commit message from scratch, this suffices(assume we would like to rebase 6 commits starting at the latest one, which is the current HEAD):
+If you want to write the new commit message from scratch (assume we would like to rebase 6 commits starting at the latest one, which is the current HEAD):
 
 `git reset --soft HEAD~3 && git commit`
 
