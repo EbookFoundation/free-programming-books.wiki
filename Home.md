@@ -1,49 +1,32 @@
-# Automated test and generate RESTful API documentation through rest client
+Welcome to the free-programming-books wiki!
 
-**Wisdom RESTClient** supports automated testing REST API, producing exquisite report, and generating exquisite REST API documentation based on historical cases. 
+Pages:
++ [Formatting](https://github.com/vhf/free-programming-books/blob/master/CONTRIBUTING.md#formatting)
++ [Squashing](https://github.com/vhf/free-programming-books/wiki/Squashing)
++ [License](https://github.com/vhf/free-programming-books/blob/master/LICENSE)
 
-**Wisdom RESTClient** 是由个人所开发的一款自动化测试REST API的工具。
-它可以自动化测试REST API并生成精美的测试报告，同时基于测试过的历史数据，可以生成精美的REST API文档。
+# FAQ:
 
-# Steps
-#### 1. Download JAR: [*`restclient-1.2.jar`*](https://linkify.me/llZ3WTn);
-   下载JAR包[`restclient-1.2.jar`](https://github.com/Wisdom-Projects/rest-client/blob/master/tools/restclient-1.2.jar)；
+Q:
+If it is a PDF, do we link directly to the PDF or to a website that has a link to the PDF?
+When there are multiple formats, but they are all available from the same website as the main one, do we just not provide a URL?
 
-#### 2. Install `Java 1.7` or higher version;
-   使用前请先安装`Java 1.7`或者更高版本；
+A:
+If there's a web page specifically about the book, that has a link to the PDF, link to the page. if not, link to the pdf.
 
-#### 3. Double click [`restclient-1.2.jar`](https://github.com/Wisdom-Projects/rest-client/blob/master/tools/restclient-1.2.jar) to launch GUI.
-   双击[`restclient-1.2.jar`](https://github.com/Wisdom-Projects/rest-client/blob/master/tools/restclient-1.2.jar)即可运行工具。
+---
 
-![image](https://github.com/Wisdom-Projects/rest-client/blob/master/images/Image_1.png)
+Q:
+What do we do when there are three or more formats (e.g. HTML, PDF and EPUB), and there are three different URL's, how do we indicate this?
 
-![image](https://github.com/Wisdom-Projects/rest-client/blob/master/images/Image_2.png)
+A:
+If there's a web page that links to multiple formats, link to that page.
+title - Author Name (format1) (format2) (format3)
 
-![image](https://github.com/Wisdom-Projects/rest-client/blob/master/images/Image_3.png)
+---
 
-![image](https://github.com/Wisdom-Projects/rest-client/blob/master/images/Image_4.png)
+Q:
+Is it preferred to use the direct link (i.e. no 301 redirects) or the shorter link?
 
-![image](https://github.com/Wisdom-Projects/rest-client/blob/master/images/Image_5.png)
-
-![image](https://github.com/Wisdom-Projects/rest-client/blob/master/images/Image_6.png)
-
-![image](https://github.com/Wisdom-Projects/rest-client/blob/master/images/Image_7.png)
-
-![image](https://github.com/Wisdom-Projects/rest-client/blob/master/images/Image_8.png)
-
-![image](https://github.com/Wisdom-Projects/rest-client/blob/master/images/Image_9.png)
-
-![image](https://github.com/Wisdom-Projects/rest-client/blob/master/images/Image_10.png)
-
-# Donations
-如果 **Wisdom RESTClient** 工具对您帮助很大，并且您很愿意支持工具的后续开发和维护，您可以扫下方二维码随意打赏，就当是请我喝杯茶或是咖啡，将不胜感激。 **♥ 谢谢 ♥**
-
-If the **Wisdom RESTClient** helps you a lot, and you would like to support this tool's further development and the continuous maintenance of this tool. You can sweep the following QR code free to donate me, which asked me to have a cup of tea or coffee. Your donation is highly appreciated. **♥ Thank you ♥** <br/>
-
-[**♥ Donate ♥ by PayPal**](https://www.paypal.me/WisdomTool) , Alipay, WeChat Pay.
-
-![Donate by pay](https://github.com/Wisdom-Projects/rest-client/blob/master/images/donate_pay.png)
-
-# Support
-Please refer to [**the blog**](http://www.cnblogs.com/witpool).<br/>
-请参考[**博客**](http://www.cnblogs.com/witpool)。
+A:
+we don't want link shortener links, or cloaked links, but redirects are ok if they make sense. Links that resolve to "file sharing sites" are not generally permitted.
